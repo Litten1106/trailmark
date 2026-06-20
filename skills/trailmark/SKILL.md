@@ -7,9 +7,8 @@ description: >-
   Triggers: 用 trailmark 做路书, 行程可视化, 导入行程, 部署路书, 路书, trailmark.
 compatibility: Requires Node.js 18+, npx, pnpm. Optional MCP for Feishu Wiki.
 metadata:
-  author: linyanzu
   version: "1.0.0"
-  template-repo: linyanzu/trailmark-template
+  template-repo: trailmark/trailmark-template
 ---
 
 # Trailmark
@@ -73,7 +72,7 @@ Trailmark Progress:
 If the user has no project yet:
 
 ```bash
-npx degit linyanzu/trailmark-template <project-name>
+npx degit trailmark/trailmark-template <project-name>
 cd <project-name>
 pnpm install
 cp .env.example .env.local
