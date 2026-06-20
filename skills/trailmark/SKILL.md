@@ -8,7 +8,7 @@ description: >-
 compatibility: Requires Node.js 18+, npx, pnpm. Optional MCP for Feishu Wiki.
 metadata:
   version: "1.0.0"
-  template-repo: trailmark/trailmark-template
+  template-repo: Litten1106/trailmark-template
 ---
 
 # Trailmark
@@ -72,7 +72,7 @@ Trailmark Progress:
 If the user has no project yet:
 
 ```bash
-npx degit trailmark/trailmark-template <project-name>
+npx degit Litten1106/trailmark-template <project-name>
 cd <project-name>
 pnpm install
 cp .env.example .env.local

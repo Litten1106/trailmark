@@ -8,7 +8,7 @@ Agent Skill — 把已有旅行行程变成可部署的可视化 H5 路书。
 
 引导任意兼容 Agent 完成：
 
-1. 拉取 [trailmark-template](https://github.com/trailmark/trailmark-template) starter
+1. 拉取 [trailmark-template](https://github.com/Litten1106/trailmark-template) starter
 2. 导入 Markdown / 飞书 / Notion 行程
 3. 校验并地理编码 POI
 4. 配置 Mapbox（含注册、token、本地 `.env.local`）
@@ -31,7 +31,7 @@ Skill 安装后在 Agent 中全局可用，名称为 `trailmark`。
 ## 首次安装
 
 ```bash
-npx skills add trailmark/trailmark --skill trailmark -g -y
+npx skills add Litten1106/trailmark --skill trailmark -g -y
 ```
 
 安装一次即可；之后通过自然语言调用 `trailmark`，无需记住仓库地址。
@@ -39,7 +39,7 @@ npx skills add trailmark/trailmark --skill trailmark -g -y
 ## 模板项目
 
 ```bash
-npx degit trailmark/trailmark-template my-trip
+npx degit Litten1106/trailmark-template my-trip
 ```
 
 ## Structure
