@@ -124,15 +124,18 @@ Re-run `validate-itinerary.mjs` after updates.
 
 ## Phase 6 — Mapbox token
 
-Follow [mapbox-setup.md](references/mapbox-setup.md).
+**First-time users:** walk through [mapbox-setup.md](references/mapbox-setup.md) step by step:
+
+1. Register at https://account.mapbox.com/auth/signup/ and verify email
+2. Copy default public token or create one with `styles:read`, `fonts:read`, `datasets:read`
+3. `cp .env.example .env.local` → set `PUBLIC_MAPBOX_ACCESS_TOKEN=pk.xxxx`
+4. Never commit `.env.local`
 
 ```bash
-# .env.local
-PUBLIC_MAPBOX_ACCESS_TOKEN=pk.xxxx
 pnpm dev
 ```
 
-Verify map loads on `/day/1` and `/map`.
+Verify map loads on `/day/1` and `/map`. If blank, see troubleshooting in mapbox-setup.md.
 
 ---
 
@@ -147,13 +150,15 @@ Verify map loads on `/day/1` and `/map`.
 
 ## Phase 8 — Vercel deploy
 
-Follow [vercel-deploy.md](references/vercel-deploy.md).
+**First-time users:** walk through [vercel-deploy.md](references/vercel-deploy.md) step by step:
 
-Summary:
-1. Push to GitHub (no `.env.local`, no credentials)
-2. Vercel Import → Framework: Other
-3. Env: `PUBLIC_MAPBOX_ACCESS_TOKEN`
-4. Test deployed URL including `/day/1` refresh (SPA rewrites)
+1. Sign up at https://vercel.com/signup (GitHub login recommended)
+2. Push repo to GitHub — no `.env.local`, no credentials
+3. Vercel **Import** → Framework: **Other** → Build: `pnpm build` → Output: `dist`
+4. Add `PUBLIC_MAPBOX_ACCESS_TOKEN` for Production + Preview + Development
+5. **Redeploy** after any env var change
+6. Optional: `PUBLIC_MAPBOX_STYLE` for custom Mapbox style
+7. Test deployed URL; refresh `/day/1` directly (SPA rewrites)
 
 ---
 

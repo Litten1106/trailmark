@@ -17,8 +17,8 @@ Guides any compatible coding agent through:
 1. Pulling the [trailmark-template](https://github.com/linyanzu/trailmark-template) starter
 2. Importing Markdown / Feishu / Notion itineraries
 3. Validating and geocoding POIs
-4. Configuring Mapbox
-5. Deploying to Vercel
+4. Configuring Mapbox（含注册、token、本地 `.env.local`）
+5. Deploying to Vercel（含 GitHub 导入、环境变量、Redeploy）
 
 **Visualization, not trip planning** — users bring their own itinerary.
 

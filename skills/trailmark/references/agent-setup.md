@@ -46,3 +46,5 @@ The agent should load this skill via its `description` triggers.
 
 - Template: https://github.com/linyanzu/trailmark-template
 - Agent Skills spec: https://agentskills.io/
+- Mapbox 注册与 token：[mapbox-setup.md](mapbox-setup.md)
+- Vercel 部署与环境变量：[vercel-deploy.md](vercel-deploy.md)
