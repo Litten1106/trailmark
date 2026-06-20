@@ -12,3 +12,7 @@
 # Sensitive
 .env.local
 .vercel
+
+# Dependencies / build
+node_modules/
+dist/
