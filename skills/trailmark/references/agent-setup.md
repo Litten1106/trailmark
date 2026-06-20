@@ -1,48 +1,54 @@
-# Install Trailmark skill
+# 安装 Trailmark Skill
 
-## Quick install (any supported agent)
+## 日常用法
+
+安装后，直接对 Agent 说：
+
+> 用 trailmark 帮我把行程做成可部署的路书
+
+或：
+
+> 帮我把这份 Markdown 行程导入 trailmark 模板并部署
+
+Skill 全局可用，名称为 `trailmark`。
+
+## 首次安装
 
 ```bash
 npx skills add linyanzu/trailmark --skill trailmark -g -y
 ```
 
-Install to specific agents:
+安装一次即可；之后通过自然语言调用，无需记住仓库地址。
+
+指定 Agent 安装：
 
 ```bash
 npx skills add linyanzu/trailmark --skill trailmark -a cursor -a claude-code -g -y
 ```
 
-List skills in the package:
+查看包内 skills：
 
 ```bash
 npx skills add linyanzu/trailmark --list
 ```
 
-## One-shot use (no install)
+## 项目级安装
 
-```bash
-npx skills use linyanzu/trailmark@trailmark
-```
-
-Pipe to your agent CLI if supported.
-
-## Project-level install
-
-From your roadbook project root (bundled with `skills-lock.json` in template):
+从路书项目根目录（模板自带 `skills-lock.json`）：
 
 ```bash
 npx skills add linyanzu/trailmark --skill trailmark -y
 ```
 
-## Verify
+## 验证
 
-After install, ask your agent:
+安装后，对 Agent 说：
 
 > 用 trailmark 帮我把行程做成路书
 
-The agent should load this skill via its `description` triggers.
+Agent 应通过 `description` 中的触发词加载本 Skill。
 
-## Docs
+## 文档
 
 - Template: https://github.com/linyanzu/trailmark-template
 - Agent Skills spec: https://agentskills.io/

@@ -1,11 +1,10 @@
 ---
 name: trailmark
 description: >-
-  Turn an existing travel itinerary (Markdown, Feishu export, Notion export)
-  into a deployable visual roadbook H5 with Mapbox maps. Use when the user
-  wants to create a trip roadbook, visualize a travel plan, import itinerary,
-  geocode POIs, set up Mapbox, or deploy to Vercel. Triggers on 路书,
-  行程可视化, trailmark, travel plan H5, itinerary visualizer.
+  把已有旅行行程（Markdown、飞书、Notion）变成可部署的 H5 可视化路书（Mapbox 地图）。
+  Use when the user wants to create a trip roadbook, visualize a travel plan,
+  import itinerary, geocode POIs, set up Mapbox, or deploy to Vercel.
+  Triggers: 用 trailmark 做路书, 行程可视化, 导入行程, 部署路书, 路书, trailmark.
 compatibility: Requires Node.js 18+, npx, pnpm. Optional MCP for Feishu Wiki.
 metadata:
   author: linyanzu
@@ -16,6 +15,16 @@ metadata:
 # Trailmark
 
 Guide users from an **existing** travel plan to a deployed H5 roadbook. This is a **visualization** workflow, not a trip-planning engine.
+
+## How users invoke this skill
+
+After install, users say things like:
+
+> 用 trailmark 帮我把行程做成可部署的路书
+
+> 帮我把这份 Markdown 行程导入 trailmark 模板并部署
+
+The skill is available globally as `trailmark`. Do not ask users to run `npx skills use ...`.
 
 ## When to use
 
